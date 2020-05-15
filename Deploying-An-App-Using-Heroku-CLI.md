@@ -4,7 +4,18 @@ Heroku is a cloud platform as a service (PaaS) supporting several programming la
 
 In this article we will discuss how you can use Heroku to deploy your app using Heroku CLI.
 
-## Deploying With Heroku
+## Table of Contents
+
+* [Deploying To Heroku](#Deploying-To-Heroku)
+  * [Create A New Domain](#Create-A-New-Domain)
+  * [Clone Git Repository](#Clone-Git-Repository)
+  * [Add Environment Variables To Config Vars](#Add-Environment-Variables-To-Config-Vars)
+  * [Test Your App](#Test-Your-App)
+  * [Errors](#Errors)
+* [Rename Heroku App](#Rename-Heroku-App)
+  * [Update Git Remotes](#Update-Git-Remotes)
+
+## Deploying To Heroku
 
 When you finished your app you probably would like to deploy your app so that users can actually start using it.
 
@@ -40,7 +51,7 @@ Once you have cloned the repository, you can push your `master branch` to Heroku
 ```
 This could take a while, depending on how big your Git repository is.
 
-### Add Environment Variables to Config Vars
+### Add Environment Variables To Config Vars
 
 **Are you using a `.env file` in your app?** Then you need to add your environment variables you defined in your `.env file` to your Heroku `config vars` before continuing. You can do this by running the `config:set` command:
 ```
