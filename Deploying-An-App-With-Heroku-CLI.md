@@ -68,6 +68,8 @@ When you are finished with all the above steps can finally open the app in your 
     heroku open
 ```
 
+### Errors
+
 When you run into an error, you can use the following command to see the logs.
 ```
     heroku logs --tail
