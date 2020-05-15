@@ -1,3 +1,7 @@
-Welcome to the weekly-nerd-1920 wiki!
+Welcome to my weekly-nerd-1920 Wiki!
 
-Article 1: [Deploying An App Using Heroku CLI](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/Deploying-An-App-Using-Heroku-CLI)
+In this Wiki you can read all the articles that I have written for this course.
+
+Article 1: [Deploying An App Using Heroku CLI](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/Deploying-An-App-Using-Heroku-CLI).
+Article 2: ...
+Article 3: ...
