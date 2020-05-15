@@ -73,7 +73,7 @@ When you run into an error, you can use the following command to see the logs.
     heroku logs --tail
 ```
 
-A common error with Heroku is that a module that is included in your `package.json` is missing from the build or the production app, because it has been removed by Heroku during pruning. The error would look something like this:
+A common error with Heroku is that a module that is included in your `package.json` is missing from the build or the production app, because it has been removed by Heroku during pruning (which means that Heroku will look at which modules are no longer required by the app and will remove those modules). The error would look something like this:
 ```
     internal/modules/cjs/loader.js:960
       throw err;
@@ -81,9 +81,9 @@ A common error with Heroku is that a module that is included in your `package.js
 
     Error: Cannot find module 'express'
 ```
-In order to create a smaller slug size for apps, the buildpack will prune out the `devDependencies` from your `package.json` at the end of the build, so that the slug will only include the `dependencies` that are listed at runtime. If there is a dependency that is in the `devDependencies` that is needed after the prune occurs, the first solution is to move the dependency to `dependencies`, so it is not removed.
+In order to create a smaller slug size for apps, the buildpack will prune out the `devDependencies` from your `package.json` at the end of the build, so that the slug will only include the `dependencies` that are listed at runtime. If there is a dependency that is in the `devDependencies` that is needed after the prune occurs, the first solution is to move the dependency to `dependencies` in your `package.json`, so it is not removed. After you did this you need to push your changes to your `master branch` and then push your `master branch` to Heroku.
 
-The seconf solution would be to turn off pruning of `devDependencies` altogether. To do this, you need to set the config var `NPM_CONFIG_PRODUCTION` to `false`. You can do this by running the `config:set` command as follows:
+The second solution would be to turn off pruning of `devDependencies` altogether. To do this, you need to set the config var `NPM_CONFIG_PRODUCTION` to `false`. You can do this by running the `config:set` command as follows:
 ```
     heroku config:set NPM_CONFIG_PRODUCTION=false
 ```
@@ -93,7 +93,7 @@ And if your app is using `Yarn`, instead of `NPM`, you need to set the config va
     heroku config:set YARN_PRODUCTION=false
 ```
 
-## Rename Heroku app
+## Rename Heroku App
 
 You can rename your app at any time by running the command below:
 ```
@@ -103,7 +103,7 @@ When you rename an app, it immediately becomes available at the new correspondin
 
 ### Update Git Remotes
 
-If you use the Heroku CLI to rename an app from inside its associated Git repository, your local Heroku remote is updated automatically. **However, other instances of the repository must update the remote’s details manually.**
+If you use the Heroku CLI to rename your app from inside its associated Git repository, your local Heroku remote is updated automatically. **However, other instances of the repository must update the remote’s details manually.**
 
 You can run the following commands to update the remote’s details in other repository instances:
 ```
