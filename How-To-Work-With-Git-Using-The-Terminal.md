@@ -91,6 +91,8 @@ git checkout -b branch_name
 
 Change `branch_name` to the name of your branch.
 
+Make sure you are in the correct branch before creating a new one. This because the current branch you're on will form the base of the new branch. So if you want to create a new branch with the `master` branch as the base you need to make sure you are currently on the `master` branch.
+
 ## Switch to Another Branch
 
 Sometimes you want to check what you did in another branch while working in your current branch. You can check the other branch by using the `checkout` command.
@@ -199,6 +201,47 @@ If you pushed the branch before, because for example someone else needed to work
 
 # Pulling From Remote Repository
 
+When you want to pull all the changes from the remote repository to your local project your can use the `pull` command. _**And make sure you are in the branch you want to pull the changes from!**_
+
+```
+git pull remote branch_name
+```
+
+Change `remote` to your remote (most of the time this is `origin`) and change `branch_name` to the name of the current branch you want to push. Most of the time you want to get the changes from the `master` branch so the command will look like this:
+
+```
+git pull origin master
+```
+
 # Stashing Changes
 
+When you are coding and you want to start over, you can easily put your changes away using the `stash save` command. 
+
+```
+git stash save
+```
+
+or (if you don't want to type that much :wink:):
+
+```
+git stash
+```
+
+When creating a stash, Git will generate a code for it so you can always get it back using the `stash apply` command.
+
+```
+git stash apply
+```
+
+Then you'll need to inspect the results carefully (with `git diff`) to see if you want to use them, and if you do, use the `stash drop` command to drop the stash.
+
+```
+git stash drop
+```
+
+You can, for example, use this when you started working on a new (clean) branch and realized you were doing them in the wrong branch. With this method you can take the changes you have now and "move" them to another branch. In this case you'll want to use `stash save` on your current branch and the other commands (`stash apply` and `stash drop`) on the branch where you want to "move" them to.
+
 # Working With Submodules
+
+# Change Git User
+
