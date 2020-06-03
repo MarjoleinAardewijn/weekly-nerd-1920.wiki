@@ -8,9 +8,13 @@ In this article we will discuss how you can work with Git using your terminal.
   * [Installing Git on Windows](#Installing-Git-on-Windows)
 * [Clone a Git Repository](#Clone-a-Git-Repository)
 * [Working With Branches](#Working-With-Branches)
+  * [Create a New Branch](#Create-a-New-Branch)
+  * [Switch to Another Branch](#Switch-to-Another-Branch)
+  * [Delete a Branch](#Delete-a-Branch)
 * [Fetch Remote Branches](#Fetch-Remote-Branches)
 * [Committing Changes](#Committing-Changes)
 * [Pushing To Remote Repository](#Pushing-To-Remote-Repository)
+  * [Create a Pull Request](#Create-a-Pull-Request)
 * [Pulling From Remote Repository](#Pulling-From-Remote-Repository)
 * [Stashing Changes](#Stashing-Changes)
 * [Working With Submodules](#Working-With-Submodules)
@@ -175,7 +179,9 @@ git push remote branch_name
 
 Change `remote` to your remote (most of the time this is `origin`) and change `branch_name` to the name of the current branch you want to push.
 
-After you pushed the branch the first time you get a link in your terminal. If you click on this link you will go to Github and create a `pull request`. When on this page you will see the following buttons:
+## Create a Pull Request
+
+After you pushed the branch the first time you get a link in your terminal. If you click on this link you will go to Github and create a **pull request**. When on this page you will see the following buttons:
 
 <img  alt="Screenshot 2020-06-03 at 13 01 07" src="https://user-images.githubusercontent.com/23479038/83629467-6e29c800-a59a-11ea-98a5-30b52df3a12a.png" alt="Choose Branches For Pull Request" width="800px">
 
