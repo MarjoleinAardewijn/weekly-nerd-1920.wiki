@@ -298,7 +298,9 @@ And if you want to see it globally:
 git config --global --edit
 ```
 
-When you want to add a user you can use the `config user.name` and `config user.email` commands.
+You can quit reading the file you typing `:qa!`.
+
+When you want to add or change a user, you can use the `config user.name` and `config user.email` commands.
 
 ```
 git config user.name “githubUsername”
@@ -310,7 +312,7 @@ git config user.email email
 
 Change "githubUsername" to your own GitHub username and "email" to the email that is linked to that account.
 
-And if you want to add a user globally:
+And if you want to add or change a user globally:
 
 ```
 git config --global user.name "githubUsername"
