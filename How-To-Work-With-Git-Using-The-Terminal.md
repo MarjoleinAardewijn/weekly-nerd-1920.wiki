@@ -243,5 +243,81 @@ You can, for example, use this when you started working on a new (clean) branch 
 
 # Working With Submodules
 
+When you want to link another repository in your repository, because that is a sub-project of your main project, you can use **submodules**.
+
+To add a new submodule you use the `submodule add` command with the web URL of the project you would like to start tracking.
+
+```
+git submodule add https://github.com/GithubUser/yourSubProject.git
+```
+
+After you added the submodule you will see that a file named `.gitmodules` is added to your repository. This is a configuration file that stores the mapping between the project’s URL and the local subdirectory you’ve pulled it into.
+
+Now you can [commit](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#committing-changes) and [push](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#pushing-to-remote-repository) your changes.
+
+## Cloning a Project with Submodules
+
+When you need to clone a project with submodules, you'll first need to clone the main repository with the `clone` command.
+
+```
+git clone https://github.com/GithubUser/yourProject.git
+```
+
+After that you'll need to run 2 commands:
+
+1. `submodule init` to initialise your local configuration file;
+2. `submodule update` to fetch all the data from that repository and check out the appropriate commit listed in your main repository.
+
+```
+git submodule init
+```
+
+```
+git submodule update
+```
+
+Another way to do this is to use the `clone --recurse-submodules` command. _**But pay attention**_, this will automatically initialise and update each submodule in the repository, including nested submodules if any of the submodules in the repository have submodules themselves.
+
+```
+git clone --recurse-submodules https://github.com/GithubUser/yourProject.git
+```
+
 # Change Git User
 
+If you want to work with 2 git account on 1 computer you can use the `config` command to define with which user you are working on that repository (local) or on all repositories (globally).
+
+You can see the configuration by running the `config --edit` command.
+
+```
+git config --edit
+```
+
+And if you want to see it globally:
+
+```
+git config --global --edit
+```
+
+When you want to add a user you can use the `config user.name` and `config user.email` commands.
+
+```
+git config user.name “githubUsername”
+```
+
+```
+git config user.email email
+```
+
+Change "githubUsername" to your own GitHub username and "email" to the email that is linked to that account.
+
+And if you want to add a user globally:
+
+```
+git config --global user.name "githubUsername"
+```
+
+```
+git config --global user.email email
+```
+
+Again change "githubUsername" to your own GitHub username and "email" to the email that is linked to that account.
