@@ -1,13 +1,24 @@
 In this article we will discuss how you can work with Git using your terminal.
 
 # Table of Contents
-* [Clone A Git Repository](#Clone-A-Git-Repository)
+
+* [Installing Git](#Installing-Git)
+  * [Installing Git on macOS](#Installing-Git-on-macOS)
+  * [Installing Git on Linux](#Installing-Git-on-Linux)
+  * [Installing Git on Windows](#Installing-Git-on-Windows)
+* [Clone a Git Repository](#Clone-a-Git-Repository)
+* [Working With Branches](#Working-With-Branches)
+* [Committing Changes](#Committing-Changes)
+* [Pushing To Remote Repository](#Pushing-To-Remote-Repository)
+* [Pulling From Remote Repository](#Pulling-From-Remote-Repository)
+* [Fetching](#Fetching)
+* [Working With Submodules](#Working-With-Submodules)
 
 # Installing Git
 
 Before you can work with Git in your terminal you first need to install it. You can do this for your operating system as described below.
 
-## Installing Git On MacOS
+## Installing Git on macOS
 
 The easiest way to install Git on a Mac is to install the Xcode Command Line Tools. On Mavericks (10.9) or above you can do this simply by running `git` in the terminal the very first time.
 
@@ -37,7 +48,7 @@ For more options, there are instructions for installing on several different Uni
 
 To install Git on Windows just go to [the Git website](https://git-scm.com/download/win) and the download will start automatically.
 
-# Clone A Git Repository
+# Clone a Git Repository
 
 When you downloaded Git and created a repository (assuming you know how to do this), you first need to clone that **remote repository** to be able to start coding. To clone a repository via your terminal you first need to copy the **web URL**. This you can find when you go to your repository and click on the green "Clone or download" button and then you can see the web URL. You'll need to copy that so you can use in the command for cloning a git repository.
 
