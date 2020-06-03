@@ -7,17 +7,19 @@ In this article we will discuss how you can work with Git using your terminal.
   * [Installing Git on Linux](#Installing-Git-on-Linux)
   * [Installing Git on Windows](#Installing-Git-on-Windows)
 * [Clone a Git Repository](#Clone-a-Git-Repository)
-* [Working With Branches](#Working-With-Branches)
+* [Working with Branches](#Working-with-Branches)
   * [Create a New Branch](#Create-a-New-Branch)
   * [Switch to Another Branch](#Switch-to-Another-Branch)
   * [Delete a Branch](#Delete-a-Branch)
 * [Fetch Remote Branches](#Fetch-Remote-Branches)
 * [Committing Changes](#Committing-Changes)
-* [Pushing To Remote Repository](#Pushing-To-Remote-Repository)
+* [Pushing to Remote Repository](#Pushing-to-Remote-Repository)
   * [Create a Pull Request](#Create-a-Pull-Request)
-* [Pulling From Remote Repository](#Pulling-From-Remote-Repository)
+* [Pulling from Remote Repository](#Pulling-from-Remote-Repository)
 * [Stashing Changes](#Stashing-Changes)
-* [Working With Submodules](#Working-With-Submodules)
+* [Working with Submodules](#Working-With-Submodules)
+  * [Cloning a Repository with Submodules](#Cloning-a-Repository-with-Submodules)
+* [Change or Add a Git User](#Change-or-Add-a-Git-User)
 
 # Installing Git
 
@@ -77,7 +79,7 @@ Congratulations you have just cloned you repository! Now you can go to the proje
 cd yourProject
 ```
 
-# Working With Branches
+# Working with Branches
 
 The most recommended way to work with Git is to work in branches. This because then your master branch is always clean and if you make a mistake you always have the last working code in your master branch. 
 
@@ -171,7 +173,7 @@ git commit -m "commit message here"
 
 The parameter `-m` stands for `message`. Here, between the quotes, you probably want to write what you are committing.
 
-# Pushing To Remote Repository
+# Pushing to Remote Repository
 
 When you committed your changes you can push them to the remote repository using the push command.
 
@@ -199,7 +201,7 @@ If you pushed the branch before, because for example someone else needed to work
 
 <img src="https://user-images.githubusercontent.com/23479038/83628728-4128e580-a599-11ea-98ee-d30ec0e19f47.png" alt="compare and pull request button" width="800px">
 
-# Pulling From Remote Repository
+# Pulling from Remote Repository
 
 When you want to pull all the changes from the remote repository to your local project your can use the `pull` command. _**And make sure you are in the branch you want to pull the changes from!**_
 
@@ -241,7 +243,7 @@ git stash drop
 
 You can, for example, use this when you started working on a new (clean) branch and realized you were doing them in the wrong branch. With this method you can take the changes you have now and "move" them to another branch. In this case you'll want to use `stash save` on your current branch and the other commands (`stash apply` and `stash drop`) on the branch where you want to "move" them to.
 
-# Working With Submodules
+# Working with Submodules
 
 When you want to link another repository in your repository, because that is a sub-project of your main project, you can use **submodules**.
 
@@ -255,7 +257,7 @@ After you added the submodule you will see that a file named `.gitmodules` is ad
 
 Now you can [commit](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#committing-changes) and [push](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#pushing-to-remote-repository) your changes.
 
-## Cloning a Project with Submodules
+## Cloning a Repository with Submodules
 
 When you need to clone a project with submodules, you'll first need to clone the main repository with the `clone` command.
 
@@ -282,7 +284,7 @@ Another way to do this is to use the `clone --recurse-submodules` command. _**Bu
 git clone --recurse-submodules https://github.com/GithubUser/yourProject.git
 ```
 
-# Change Git User
+# Change or Add a Git User
 
 If you want to work with 2 git account on 1 computer you can use the `config` command to define with which user you are working on that repository (local) or on all repositories (globally).
 
