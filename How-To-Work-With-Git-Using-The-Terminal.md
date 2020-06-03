@@ -8,10 +8,11 @@ In this article we will discuss how you can work with Git using your terminal.
   * [Installing Git on Windows](#Installing-Git-on-Windows)
 * [Clone a Git Repository](#Clone-a-Git-Repository)
 * [Working With Branches](#Working-With-Branches)
+* [Fetch Remote Branches](#Fetch-Remote-Branches)
 * [Committing Changes](#Committing-Changes)
 * [Pushing To Remote Repository](#Pushing-To-Remote-Repository)
 * [Pulling From Remote Repository](#Pulling-From-Remote-Repository)
-* [Fetching](#Fetching)
+* [Stashing Changes](#Stashing-Changes)
 * [Working With Submodules](#Working-With-Submodules)
 
 # Installing Git
@@ -50,9 +51,9 @@ To install Git on Windows just go to [the Git website](https://git-scm.com/downl
 
 # Clone a Git Repository
 
-When you downloaded Git and created a repository (assuming you know how to do this), you first need to clone that **remote repository** to be able to start coding. To clone a repository via your terminal you first need to copy the **web URL**. This you can find when you go to your repository and click on the green "Clone or download" button and then you can see the web URL. You'll need to copy that so you can use in the command for cloning a git repository.
+When you downloaded Git and created a repository (assuming you know how to do this), you first need to clone that **remote repository** to be able to start coding. To clone a remote repository via your terminal you first need to copy the **web URL**. This you can find when you go to your repository on GitHub and click on the green "Clone or download" button. Once you clicked on the button you can see the web URL. You'll need to copy that so you can use in the `clone` command.
 
-<img src="https://user-images.githubusercontent.com/23479038/83614382-6ad81180-a585-11ea-8a99-b6451ed1d083.png" width="500px">
+<img src="https://user-images.githubusercontent.com/23479038/83614382-6ad81180-a585-11ea-8a99-b6451ed1d083.png" alt="web URL" width="500px">
 
 After you copied the web URL, you'll need to start your terminal and go to the folder you want store your project. You can go to the folder using the change directory command.
 
@@ -60,7 +61,7 @@ After you copied the web URL, you'll need to start your terminal and go to the f
 cd Path/To/Folder
 ```
 
-When you are in the right folder you can start cloning the repository using the command for cloning a repository.
+When you are in the right folder you can start cloning the repository using the `clone` command.
 
 ```
 git clone https://github.com/GithubUser/yourProject.git
@@ -74,18 +75,124 @@ cd yourProject
 
 # Working With Branches
 
-- create new branch
-- switch to another (existing) branch
-- delete branch
+The most recommended way to work with Git is to work in branches. This because then your master branch is always clean and if you make a mistake you always have the last working code in your master branch. 
 
+## Create a New Branch
 
+To create a new branch you need to run the command for creating a branch.
+
+```
+git checkout -b branch_name
+```
+
+Change `branch_name` to the name of your branch.
+
+## Switch to Another Branch
+
+Sometimes you want to check what you did in another branch while working in your current branch. You can check the other branch by using the `checkout` command.
+
+```
+git checkout branch_name
+```
+
+Change `branch_name` to the name of the branch you want to switch to.
+
+**Pay attention:** You can't switch to another branch if your current branch already has some changes. If you still need to switch to another branch you need to [stash your work](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#stashing-changes) or [commit your changes](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#committing-changes).
+
+## Delete a Branch
+
+To delete a branch you can use the `delete` command.
+
+```
+git branch -d branch_name
+```
+
+Change `branch_name` to the name of the branch you want to delete.
+
+# Fetch Remote Branches
+
+When you are working in a team or want to work on another computer you need to fetch the **remote branches** to be able to work on / switch to them.
+
+To fetch the remote branches you can simply use the `fetch` command.
+
+```
+git fetch
+```
 
 # Committing Changes
 
+When you made some changes in your code you need to commit them when you are finished to be able to [push](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/How-To-Work-With-Git-Using-The-Terminal#pushing-to-remote-repository) them to the remote repository.
+
+First you need to see which files you changed. You can do this by using the `status` command.
+
+```
+git status
+```
+
+When files are staged, which means that they will be included in the commit, they are green. If this is not the case then they are red and need to be staged before you can commit them. You can do this two ways. You can add them all at once by using the `add .` command.
+
+```
+git add .
+```
+
+But if you want to only add some of the files, because you want to for example categorise them in different commits. You can also add files one by one.
+
+```
+git add file.js
+```
+
+Or if you want to add all the files in one directory:
+
+```
+git add directory-name/*
+```
+
+And change `directory-name` to the name of your directory.
+
+If you are not sure what is changed in a file, you can see this using the `diff` command.
+
+```
+git diff file.js
+```
+
+After running this command you will see all the changes in that file. You can see the deleted lines in red with a `-` in advance and added lines in green with a `+` in advance. And if you want to close it you can simply press the `q` key.
+
+After adding the files you can commit them using the `commit` command.
+
+```
+git commit -m "commit message here"
+```
+
+The parameter `-m` stands for `message`. Here, between the quotes, you probably want to write what you are committing.
+
 # Pushing To Remote Repository
+
+When you committed your changes you can push them to the remote repository using the push command.
+
+```
+git push remote branch_name
+```
+
+Change `remote` to your remote (most of the time this is `origin`) and change `branch_name` to the name of the current branch you want to push.
+
+After you pushed the branch the first time you get a link in your terminal. If you click on this link you will go to Github and create a `pull request`. When on this page you will see the following buttons:
+
+<img  alt="Screenshot 2020-06-03 at 13 01 07" src="https://user-images.githubusercontent.com/23479038/83629467-6e29c800-a59a-11ea-98a5-30b52df3a12a.png" alt="Choose Branches For Pull Request" width="800px">
+
+In the first button you can choose to with branch you want to push your branch, most of the time this is `master`. And in the second button you need to make sure your current branch you want to push is selected.
+
+After you selected the branches you can create the pull request by clicking on the green "Create pull request" button. When there are no **merge conflicts** you can merge the branch and delete it if you are sure you don't have to use it anymore in the future.
+
+<img src="https://user-images.githubusercontent.com/23479038/83629216-fe1b4200-a599-11ea-820f-59542cfb5ac8.png" alt="Create Pull Request" width="800px">
+
+When there are merge conflicts you first need to solve them. You can do this as described on the page.
+
+If you pushed the branch before, because for example someone else needed to work on it, you can still create a pull request. But this time the easiest way is to go to Github. Here you will see a banner with a green "compare & pull request" button. When you click on this button you will be sent to the pull request page as explained earlier.
+
+<img src="https://user-images.githubusercontent.com/23479038/83628728-4128e580-a599-11ea-98ee-d30ec0e19f47.png" alt="compare and pull request button" width="800px">
 
 # Pulling From Remote Repository
 
-# Fetching
+# Stashing Changes
 
 # Working With Submodules
