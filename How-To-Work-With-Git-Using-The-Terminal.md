@@ -5,7 +5,7 @@ In this article we will discuss how you can work with Git using your terminal.
 
 # Installing Git
 
-Before you can work with Git in your terminal you first need to install it. 
+Before you can work with Git in your terminal you first need to install it. You can do this for your operating system as described below.
 
 ## Installing Git On MacOS
 
