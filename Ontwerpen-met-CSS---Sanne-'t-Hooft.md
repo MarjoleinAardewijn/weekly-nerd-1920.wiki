@@ -14,6 +14,6 @@ Aantekeningen:
 
 ## Interessante bronnen
 
-[Website Sanne](https://www.sinds1971.nl/)
-[Little Big Details](https://littlebigdetails.com/)
+[Website Sanne](https://www.sinds1971.nl/) \
+[Little Big Details](https://littlebigdetails.com/) \
 [Microinteractions - Dan Saffer](http://1.droppdf.com/files/ft5ct/oreilly-microinteractions-full-color-edition-2014.pdf)
