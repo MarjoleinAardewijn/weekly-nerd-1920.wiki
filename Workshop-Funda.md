@@ -1,10 +1,14 @@
-## Inleiding
-
 Voor deze workshop zijn we op 26 februari 2020 naar het hoofdkantoor van Funda gegaan in Amsterdam. Daar eenmaal aangekomen, kregen wij een korte presentatie van Lars Douwe Schuitema over het bedrijf en daarna gingen we in teams aan de slag.
 
 <img width="365" alt="82546749-eb941800-9b58-11ea-9eca-8dc888507644" src="https://user-images.githubusercontent.com/23479038/85924149-97373300-b890-11ea-8451-006b4b43e509.png">
 
 <img width="1341" alt="82546765-f189f900-9b58-11ea-942f-7d90f4ac4cc4" src="https://user-images.githubusercontent.com/23479038/85924154-9bfbe700-b890-11ea-8a3b-a9e2c407c347.png">
+
+## Inhoudsopgave
+
+* [Installeren](#Installeren)
+* [Funda](#Funda)
+* [De Workshop](#De-Workshop)
 
 ## Installeren
 
