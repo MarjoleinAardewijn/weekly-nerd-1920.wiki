@@ -11,3 +11,9 @@ Inleiding...
 Aantekeningen:
 
 ![20200627_164848](https://user-images.githubusercontent.com/23479038/85925155-dd8f9080-b896-11ea-837e-f539fe87e111.jpg)
+
+## Interessante bronnen
+
+[Website Sanne](https://www.sinds1971.nl/)
+[Little Big Details](https://littlebigdetails.com/)
+[Microinteractions - Dan Saffer](http://1.droppdf.com/files/ft5ct/oreilly-microinteractions-full-color-edition-2014.pdf)
