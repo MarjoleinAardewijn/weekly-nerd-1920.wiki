@@ -8,6 +8,6 @@ Article 3: [How To View A Localhost Website On Other Devices](https://github.com
 
 ## Weekly Nerds
 
-- [#1 Hidde de Vries (Toegankelijkheid en CSS expert bij W3C) - Geweldig Grafisch Ontwerp]()
+- [#1 Hidde de Vries (Toegankelijkheid en CSS expert bij W3C) - Geweldig Grafisch Ontwerp](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/Geweldig-Grafisch-Ontwerp)
 - [#2 Funda Workshop](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/Workshop-Funda)
 - [#3 Sanne 't Hooft (Docent CMD, HvA) - Ontwerpen met CSS](https://github.com/MarjoleinAardewijn/weekly-nerd-1920/wiki/Ontwerpen-met-CSS)
