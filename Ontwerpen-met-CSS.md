@@ -1,4 +1,4 @@
-Sanne 't Hooft is een CMD docent aan het HvA. Hij liet tijdens zijn presentatie een aantal voorbeelden die van wat een aantal eerste jaars studenten hadden gemaakt met CSS. Dat zag er allemaal echt super gaaf uit en ik was er echt van onder de indruk.
+Sanne 't Hooft is een CMD docent aan het HvA. Hij liet tijdens zijn presentatie op 19 februari 2020 een aantal CSS projecten zien een aantal eerste jaars CMD studenten. Dat zag er allemaal echt super gaaf uit en ik was er erg van onder de indruk.
 
 Ook liet hij een carousel zien die hij gemaakt had en gaf hij hier ook uitleg bij. Dit was echt super leerzaam! Hij had hierbij namelijk op de kleinste details gelet en zelfs hele berekeningen bij gemaakt om de animaties zo soepel en echt mogelijk te laten verlopen.
 
