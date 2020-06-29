@@ -1,5 +1,13 @@
 Deze Weekly Nerd werd gegeven door Hidde de Vries op 13 februari 2020 op de HvA. Hidde is Toegankelijkheid en CSS expert bij W3C en een oude collega van Vasilis.
 
+## Inhoudsopgave
+
+* [Geweldig Grafisch Ontwerp Toepassen Op Het Web](#Geweldig-Grafisch-Ontwerp-Toepassen-Op-Het-Web)
+  * [Typografie](#Typografie)
+  * [Layouts](#Layouts)
+* [Tips](#Tips)
+* [Aantekeningen](#Aantekeningen)
+
 ## Geweldig Grafisch Ontwerp Toepassen Op Het Web
 
 > Het web is klaar voor geweldig grafisch ontwerp
