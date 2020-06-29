@@ -1,6 +1,6 @@
 Deze Weekly Nerd werd gegeven door Hidde de Vries op 13 februari 2020 op de HvA. Hidde is Toegankelijkheid en CSS expert bij W3C en een oude collega van Vasilis.
 
-## Geweldig Grafisch ontwerp toepassen op het web
+## Geweldig Grafisch Ontwerp Toepassen Op Het Web
 
 > Het web is klaar voor geweldig grafisch ontwerp
 
@@ -19,7 +19,7 @@ Vroeger waren de logo's en letters van bedrijven heel sierlijk, maar tegenwoordi
 
 Door de nieuwe layout modi van CSS, `flexbox` en `grid`, toe te passen in het web is het nu wel mogelijk om geweldig grafische ontwerpen te maken. En om het nog leuker te maken heeft CSS ook nog `z-index` toegevoegd, waarmee je nog veel meer leuke ontwerpen kan realiseren zoals bijvoorbeeld overlappende content.
 
-## Tips van Hidde
+## Tips
 
 Tijdens zijn presentatie heeft Hidde ook nog een aantal tips aan ons gegeven. Deze zijn hieronder te lezen.
 
