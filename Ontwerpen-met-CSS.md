@@ -2,6 +2,12 @@ Sanne 't Hooft is een CMD docent aan het HvA. Hij liet tijdens zijn presentatie 
 
 Ook liet hij een carousel zien die hij gemaakt had en gaf hij hier ook uitleg bij. Dit was echt super leerzaam! Hij had hierbij namelijk op de kleinste details gelet en zelfs hele berekeningen bij gemaakt om de animaties zo soepel en echt mogelijk te laten verlopen.
 
+## Inhoudsopgave
+
+* [Drie definities Micro-interacties - Dan Saffer](#Drie-definities-Micro-interacties-Dan-Saffer)
+* [Interessante bronnen](#Interessante-bronnen)
+* [Aantekeningen](#Aantekeningen)
+
 ## Drie definities Micro-interacties - Dan Saffer
 
 1. Signatuur moment in een digitaal product.
