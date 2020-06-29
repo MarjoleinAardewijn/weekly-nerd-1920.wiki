@@ -4,7 +4,7 @@ Deze Weekly Nerd werd gegeven door Hidde de Vries op 13 februari 2020 op de HvA.
 
 > Het web is klaar voor geweldig grafisch ontwerp
 
-Met deze zin begon Hidde zijn presentatie en gaf hierbij een aantal mooie voorbeelden van oude schilders. Hij vind het namelijk jammer dat we ons allemaal zo beperkt houden op het web. Er is zoveel mogelijk, maar vaak blijven we binnen de lijntjes en doen we elkaar allemaal na. En focussen we ons op de kleine details, zoals bijvoorbeeld Facebook dagen kan spenderen om een icon in de navigatiebalk aan te passen om te kijken wat voor impact dit heeft op de gebruikers. Dit vind Hidde zonde! En wilt zich graag richten op het "wow-effect" voor de gebruikers, want alleen dan zal een website beter blijven hangen.
+Met deze zin begon Hidde zijn presentatie en gaf hierbij een aantal mooie voorbeelden van oude schilders. Hij vindt het namelijk jammer dat we ons allemaal zo beperkt houden op het web. Er is zoveel mogelijk, maar vaak blijven we binnen de lijntjes en doen we elkaar allemaal na. En focussen we ons op de kleine details, zoals bijvoorbeeld Facebook dagen kan spenderen om een icon in de navigatiebalk aan te passen om te kijken wat voor impact dit heeft op de gebruikers. Dit vindt Hidde zonde! En wilt zich graag richten op het "wow-effect" voor de gebruikers, want alleen dan zal een website beter blijven hangen.
 
 ### Typografie
 
