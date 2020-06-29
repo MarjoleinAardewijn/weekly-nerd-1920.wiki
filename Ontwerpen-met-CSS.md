@@ -12,7 +12,7 @@ Ook liet hij een carousel zien die hij gemaakt had en gaf hij hier ook uitleg bi
 
 Bij micro-interacties is het heel belangrijk dat je echt tot in de details iets uitwerkt om een goed gevoel van de beweging te creëren. Zo is een beweging nooit lineaire. Wanneer je bijvoorbeeld ease in en out zou gebruiken voor een beweging, zal dit ten alle tijden een onnatuurlijk effect geven, aangezien een organisme nooit precies lineaire bewegingen zou hebben. Daarom is het belangrijk om te experimenteren met verschillende animaties om een zo natuurlijk mogelijke beweging te krijgen. Hier zijn micro-interacties dus heel belangrijk bij.
 
-Wanneer je een goede website wilt maken is het heel belangrijk om de behoeften van de gebruikers goed te snappen. Hierdoor kun je namelijk een fijne interactie maken. Verder gaf Sanne ook aan dat het erg belangrijk is om te experimenteren met de interacties en hierbij bijvoorbeeld A/B testen in te zetten om zo te kunnen onderzoeken welke interactie het beste werkt voor de gebruikers.
+Wanneer je een goede website wilt maken is het heel belangrijk om de behoeften van de gebruikers goed te snappen. Wanneer je namelijk hun behoeftes goed snapt kun je pas echt een fijne interactie maken. Sanne gaf ook nog aan dat het erg belangrijk is om te experimenteren met de interacties en hierbij bijvoorbeeld A/B testen in te zetten om zo te kunnen onderzoeken welke interactie het beste werkt voor de gebruikers.
 
 Aantekeningen:
 
