@@ -4,7 +4,7 @@ Ook liet hij een carousel zien die hij gemaakt had en gaf hij hier ook uitleg bi
 
 ## Inhoudsopgave
 
-* [Drie definities Micro-interacties - Dan Saffer](#Drie-definities-Micro-interacties-Dan-Saffer)
+* [Drie definities Micro-interacties - Dan Saffer](#Drie-definities-Micro-interacties---Dan-Saffer) 
 * [Interessante bronnen](#Interessante-bronnen)
 * [Aantekeningen](#Aantekeningen)
 
