@@ -14,10 +14,6 @@ Bij micro-interacties is het heel belangrijk dat je echt tot in de details iets 
 
 Wanneer je een goede website wilt maken is het heel belangrijk om de behoeften van de gebruikers goed te snappen. Wanneer je namelijk hun behoeftes goed snapt kun je pas echt een fijne interactie maken. Sanne gaf ook nog aan dat het erg belangrijk is om te experimenteren met de interacties en hierbij bijvoorbeeld A/B testen in te zetten om zo te kunnen onderzoeken welke interactie het beste werkt voor de gebruikers.
 
-## Aantekeningen
-
-![20200627_164848](https://user-images.githubusercontent.com/23479038/85925155-dd8f9080-b896-11ea-837e-f539fe87e111.jpg)
-
 ## Interessante bronnen
 
 Hieronder staan nog een aantal interessante bronnen die tijdens de presentatie zijn genoemd en mogelijk nog leuk zijn om te bekijken.
@@ -25,3 +21,7 @@ Hieronder staan nog een aantal interessante bronnen die tijdens de presentatie z
 [Website Sanne](https://www.sinds1971.nl/) \
 [Little Big Details](https://littlebigdetails.com/) \
 [Microinteractions - Dan Saffer](http://1.droppdf.com/files/ft5ct/oreilly-microinteractions-full-color-edition-2014.pdf)
+
+## Aantekeningen
+
+![20200627_164848](https://user-images.githubusercontent.com/23479038/85925155-dd8f9080-b896-11ea-837e-f539fe87e111.jpg)
