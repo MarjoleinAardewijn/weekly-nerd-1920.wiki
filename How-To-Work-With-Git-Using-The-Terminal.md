@@ -335,3 +335,4 @@ Now, isn't that easy! I hope this article gave you the tools to start using Git 
 ## Sources
 
 - [Git Docs: git stash](https://git-scm.com/docs/git-stash)
+- [Git Docs: Submodules](https://git-scm.com/book/nl/v2/Git-Tools-Submodules)
