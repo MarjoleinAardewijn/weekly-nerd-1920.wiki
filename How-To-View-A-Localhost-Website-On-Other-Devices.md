@@ -32,3 +32,11 @@ When you found your Local IP Address you can view it on another device. You do t
 For example, if I was serving on `localhost:3030` and my Local IP Address is `192.168.1.2`, on another device's, in this case my phone's, browser I would navigate to `http://192.168.1.2:3030`. The `http://` is important, don't leave it off!
 
 Now, wasn't that simple! Finally you can view and test your website on other devices!! :tada::relieved:
+
+## Conclusion
+
+The most proper way to test your website is to do this on real devices. Only then you'll know for sure if it works and looks the way you intended. There are multiple ways to view and test your website on other devices, but the fastest and most of all, easiest way is to use your localhost. Just try it yourself, I'm sure you'll be amazed with how easy it is!
+
+## Sources
+
+- [Medium](https://medium.com/@prowe214/tip-how-to-view-localhost-web-apps-on-your-phone-ad6b2c883a7c)
