@@ -14,6 +14,8 @@ In this article we will discuss how you can use Heroku to deploy your app using 
   * [Errors](#Errors)
 * [Rename Heroku App](#Rename-Heroku-App)
   * [Update Git Remotes](#Update-Git-Remotes)
+* [Conclusion](#Conclusion)
+* [Sources](#Sources)
 
 ## Deploying To Heroku
 
@@ -126,6 +128,8 @@ You can run the following commands to update the remote’s details in other rep
 Replace `new-name` with the new name of the app, as specified in the `rename` command.
 
 ## Conclusion
+
+Now, wasn't that easy! I hope this article gave you the tools to start using the Heroku CLI yourself and will help you to deploy your website. And if this was the first time you worked with the terminal to deploy a website: awesome! I hope this made you wanting to use it more in the future. And keep in mind, don't be scared to do something wrong! If you follow all the steps and read all the outputs of your terminal, you'll be fine!
 
 ## Sources
 
