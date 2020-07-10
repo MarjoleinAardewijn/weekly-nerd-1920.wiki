@@ -124,3 +124,13 @@ You can run the following commands to update the remote’s details in other rep
     heroku git:remote -a new-name
 ```
 Replace `new-name` with the new name of the app, as specified in the `rename` command.
+
+## Conclusion
+
+## Sources
+
+- [Heroku](https://en.wikipedia.org/wiki/Heroku)
+- [Polyglot](https://en.wikipedia.org/wiki/Polyglot_(computing)/)
+- [Heroku - Config Vars](https://devcenter.heroku.com/articles/config-vars)
+- [Heroku - Troubleshooting Node Deploys](https://devcenter.heroku.com/articles/troubleshooting-node-deploys)
+- [Heroku - Renaming Apps](https://devcenter.heroku.com/articles/renaming-apps)
