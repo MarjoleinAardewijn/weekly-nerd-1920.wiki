@@ -20,6 +20,8 @@ In this article we will discuss how you can work with Git using your terminal.
 * [Working with Submodules](#Working-With-Submodules)
   * [Cloning a Repository with Submodules](#Cloning-a-Repository-with-Submodules)
 * [Change or Add a Git User](#Change-or-Add-a-Git-User)
+* [Conclusion](#Conclusion)
+* [Sources](#Sources)
 
 # Installing Git
 
@@ -325,3 +327,11 @@ git config --global user.email email
 ```
 
 Again change "githubUsername" to your own GitHub username and "email" to the email that is linked to that account.
+
+# Conclusion
+
+Now, isn't that easy! I hope this article gave you the tools to start using Git yourself via the terminal. And if this was the first time you worked with git via the terminal: awesome! I hope this made you wanting to use it more in the future. And keep in mind, don't be scared to do something wrong! If you follow all the steps, use branches and read all the outputs of your terminal, you'll be fine!
+
+# Sources
+
+- [Git Docs: git stash](https://git-scm.com/docs/git-stash)
